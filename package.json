@@ -2,10 +2,18 @@
   "name": "@skhema/method",
   "version": "0.4.1",
   "description": "The complete public Skhema method: canonical vocabulary, element and component definitions, and structural validation",
+  "keywords": [
+    "skhema",
+    "method",
+    "strategy",
+    "vocabulary",
+    "validation"
+  ],
+  "author": "Skhema Team",
+  "license": "MIT",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
-  "sideEffects": false,
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -30,22 +38,10 @@
       ]
     }
   },
+  "sideEffects": false,
   "files": [
     "dist"
   ],
-  "scripts": {
-    "build": "tsc",
-    "prebuild": "rm -rf dist"
-  },
-  "keywords": [
-    "skhema",
-    "method",
-    "strategy",
-    "vocabulary",
-    "validation"
-  ],
-  "author": "Skhema Team",
-  "license": "MIT",
   "engines": {
     "node": ">=18.0.0"
   },
@@ -57,15 +53,19 @@
     "typescript": "^5.0.0",
     "vitest": "^4.0.17"
   },
-  "publishConfig": {
-    "access": "public"
-  },
-  "homepage": "https://skhema.com/docs/method",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/skhema/method.git"
   },
   "bugs": {
     "url": "https://github.com/skhema/method/issues"
+  },
+  "homepage": "https://skhema.com/docs/method",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prebuild": "rm -rf dist"
   }
 }
