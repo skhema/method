@@ -18,6 +18,12 @@ import type { ComponentValue, ElementValue } from '../vocabulary/index.js'
 export interface ElementDisplaySource {
   /** Canonical one-line statement of what the element must express. */
   description: string
+  /**
+   * Plain-language one-liner for a reader naive to the Skhema vocabulary
+   * (reviewer-orientation register; ratified 2026-08-04). Complements
+   * `description`, which is authoring-normative.
+   */
+  gloss: string
   /** Canonical example phrasings, in presentation order. */
   examples: string[]
 }
@@ -32,6 +38,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
   ElementDisplaySource
 > = {
   key_challenge: {
+    gloss: 'the specific problem this strategy exists to solve',
     description:
       'A key challenge must identify who is facing the challenge, what pressure is creating it, and why it matters.',
     examples: [
@@ -39,6 +46,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   supporting_fact: {
+    gloss: 'evidence for why the challenge is real',
     description:
       'A supporting fact must identify what is being measured or observed and state the evidence clearly.',
     examples: [
@@ -47,6 +55,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   impact: {
+    gloss: 'what the challenge costs if left unaddressed',
     description:
       'An impact must identify what is affected and explain how the challenge creates that effect.',
     examples: [
@@ -56,6 +65,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   guiding_policy: {
+    gloss: 'the overall approach you\'re committing to',
     description:
       'A guiding policy must state a strategic action and the object it acts on.',
     examples: [
@@ -66,6 +76,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   competitor_move: {
+    gloss: 'what others in your space are doing',
     description:
       'A competitor move must identify the actor making the move and the move being made.',
     examples: [
@@ -74,6 +85,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   scope: {
+    gloss: 'where you will and won\'t play',
     description:
       'A scope element must define what is included, excluded, or bounded.',
     examples: [
@@ -83,6 +95,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   constraint: {
+    gloss: 'a limit the approach must respect',
     description:
       'A constraint must identify the source of the limitation and the limitation it imposes.',
     examples: [
@@ -91,6 +104,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   solution: {
+    gloss: 'a strategic option you\'d pursue',
     description:
       'A solution must identify the strategic option or intervention being considered.',
     examples: [
@@ -100,6 +114,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   assumption_hypothesis: {
+    gloss: 'a belief the work depends on',
     description:
       'An assumption hypothesis must state the belief or condition that needs to be true.',
     examples: [
@@ -108,6 +123,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   experiment: {
+    gloss: 'a test to validate an assumption',
     description: 'An experiment must state the test action to perform.',
     examples: [
       'Conduct a market test by launching a limited edition prestige-like Olay product in select mass channels.',
@@ -115,6 +131,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   action: {
+    gloss: 'a step someone will take',
     description:
       'An action must state the concrete task, decision, or implementation step to perform.',
     examples: [
@@ -123,11 +140,13 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   investment: {
+    gloss: 'money or resources committed',
     description:
       'An investment must identify the commitment amount and what is being invested in.',
     examples: ['Return on Invested Capital.'],
   },
   estimate: {
+    gloss: 'expected size or effort of the work',
     description:
       'An estimate must state what is being estimated and the estimated amount or range.',
     examples: [
@@ -136,6 +155,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   baseline: {
+    gloss: 'where things stand today',
     description:
       'A baseline must identify what is measured and the starting value or condition.',
     examples: [
@@ -144,6 +164,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   outcome: {
+    gloss: 'the result you\'re aiming for',
     description:
       'An outcome must identify the target object and the desired value or state.',
     examples: [
@@ -152,6 +173,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   performance_variable: {
+    gloss: 'a measure you\'ll track to judge progress',
     description:
       'A performance variable must identify the metric or indicator to track.',
     examples: [
@@ -160,6 +182,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   capability: {
+    gloss: 'a skill or capacity the organisation needs',
     description:
       'A capability must identify the organizational ability required to support the strategy.',
     examples: [
@@ -168,6 +191,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   system: {
+    gloss: 'a process or tool that supports execution',
     description:
       'A system must identify the process, tool, governance mechanism, or routine that supports execution.',
     examples: [
@@ -176,6 +200,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   principle: {
+    gloss: 'a working rule the organisation holds to',
     description:
       'A principle must state the durable rule or standard that should guide decisions.',
     examples: [

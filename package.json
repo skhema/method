@@ -1,6 +1,6 @@
 {
   "name": "@skhema/method",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "description": "The complete public Skhema method: canonical vocabulary, element and component definitions, and structural validation",
   "keywords": [
     "skhema",

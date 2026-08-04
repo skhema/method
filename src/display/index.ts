@@ -30,6 +30,11 @@ export interface ElementDisplay {
   position: number
   /** Canonical one-line statement of what the element must express. */
   description: string
+  /**
+   * Plain-language one-liner for a reader naive to the Skhema vocabulary
+   * (reviewer-orientation register; ratified 2026-08-04).
+   */
+  gloss: string
   /** Canonical example phrasings, in presentation order. */
   examples: string[]
 }
@@ -71,6 +76,7 @@ function buildElementDisplay(): ElementDisplay[] {
         component: component.value,
         position: componentPosition * 100 + elementIndex,
         description: source.description,
+        gloss: source.gloss,
         examples: source.examples,
       })
     })
