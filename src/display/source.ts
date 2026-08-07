@@ -45,10 +45,10 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
       'Anti-competition laws in Australia hinder the ability to grow through acquisitions.',
     ],
   },
-  supporting_fact: {
+  fact: {
     gloss: 'evidence for why the challenge is real',
     description:
-      'A supporting fact must identify what is being measured or observed and state the evidence clearly.',
+      'A fact must identify what is being measured or observed and state the evidence clearly.',
     examples: [
       'Q1 FY24 sales reached $1.5M, 18% below the prior year.',
       'Foot traffic declined 12% across metropolitan stores over the past two quarters.',
@@ -65,7 +65,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   guiding_policy: {
-    gloss: 'the overall approach you\'re committing to',
+    gloss: "the overall approach you're committing to",
     description:
       'A guiding policy must state a strategic action and the object it acts on.',
     examples: [
@@ -85,7 +85,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   scope: {
-    gloss: 'where you will and won\'t play',
+    gloss: "where you will and won't play",
     description:
       'A scope element must define what is included, excluded, or bounded.',
     examples: [
@@ -104,7 +104,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   solution: {
-    gloss: 'a strategic option you\'d pursue',
+    gloss: "a strategic option you'd pursue",
     description:
       'A solution must identify the strategic option or intervention being considered.',
     examples: [
@@ -164,7 +164,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   outcome: {
-    gloss: 'the result you\'re aiming for',
+    gloss: "the result you're aiming for",
     description:
       'An outcome must identify the target object and the desired value or state.',
     examples: [
@@ -173,7 +173,7 @@ export const ELEMENT_DISPLAY_SOURCE: Record<
     ],
   },
   performance_variable: {
-    gloss: 'a measure you\'ll track to judge progress',
+    gloss: "a measure you'll track to judge progress",
     description:
       'A performance variable must identify the metric or indicator to track.',
     examples: [

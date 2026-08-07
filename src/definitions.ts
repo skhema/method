@@ -316,7 +316,7 @@ const keyChallengeSlots = [
   ),
 ]
 
-const supportingFactSlots = [
+const factSlots = [
   methodSlot(
     'subject',
     'The entity, activity, metric, market, or operating area the fact describes.',
@@ -329,7 +329,7 @@ const supportingFactSlots = [
         'capability',
       ],
       diagnostics: {
-        missing: 'Identify what the supporting fact is about.',
+        missing: 'Identify what the fact is about.',
         weak: 'Make the subject of the fact specific enough to support a challenge.',
       },
     }
@@ -363,7 +363,7 @@ const supportingFactSlots = [
       required: false,
       acceptedEntityTypes: ['timeframe'],
       diagnostics: {
-        weak: 'Clarify the time period for the supporting fact.',
+        weak: 'Clarify the time period for the fact.',
       },
     }
   ),
@@ -1560,13 +1560,13 @@ export const elementDefinitions = [
     }
   ),
   element(
-    elementPositionInSchema('supporting_fact'),
-    'supporting_fact',
+    elementPositionInSchema('fact'),
+    'fact',
     'diagnosis',
     'indicative',
-    ELEMENT_DISPLAY_SOURCE.supporting_fact.examples,
+    ELEMENT_DISPLAY_SOURCE.fact.examples,
     {
-      methodSlots: supportingFactSlots,
+      methodSlots: factSlots,
       rules: {
         minimumRequiredSlots: 2,
       },
@@ -1838,10 +1838,10 @@ export const elementDefinitions = [
 export const elementRelationshipDefinitions = [
   relationship(
     'key_challenge',
-    'supporting_fact',
+    'fact',
     'EVIDENCED_BY',
     'Evidenced By',
-    'A key challenge is evidenced by supporting facts.'
+    'A key challenge is evidenced by facts.'
   ),
   relationship(
     'key_challenge',

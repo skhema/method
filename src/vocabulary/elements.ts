@@ -4,9 +4,9 @@ export const ELEMENT_TYPES = {
     label: 'Key Challenge',
     acronym: 'CHL',
   },
-  SUPPORTING_FACT: {
-    value: 'supporting_fact',
-    label: 'Supporting Fact',
+  FACT: {
+    value: 'fact',
+    label: 'Fact',
     acronym: 'FCT',
   },
   IMPACT: {

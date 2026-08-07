@@ -40,7 +40,7 @@ ELEMENT_TYPES.KEY_CHALLENGE
 // { value: 'key_challenge', label: 'Key Challenge', acronym: 'CHL' }
 
 getElementsForComponent(COMPONENT_TYPES.DIAGNOSIS.value).map((e) => e.value)
-// ['key_challenge', 'supporting_fact', 'impact']
+// ['key_challenge', 'fact', 'impact']
 
 isValidElementValue('experiment') // true
 ```
