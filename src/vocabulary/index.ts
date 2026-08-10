@@ -16,6 +16,8 @@ export {
   type ElementValue,
 } from './elements.js'
 
+export { ELEMENT_HINTS } from './hints.js'
+
 export {
   COMPONENT_CONTEXT_SOURCES,
   SKHEMA_MAPPING,
