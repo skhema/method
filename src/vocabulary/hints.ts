@@ -4,7 +4,7 @@ import { ElementValue } from './elements.js'
  * First-layer, inline empty-state hints — one direct instruction per element
  * type, rendered inside an empty element section on the component card.
  *
- * Canonical source for every consumer (workspace cards, the public
+ * Canonical source for every consumer (project cards, the public
  * playground). Keyed by `ElementValue` so a vocabulary rename
  * fails typecheck here rather than silently dropping a hint. The *second
  * layer* (on-demand method guidance) is `ELEMENT_GUIDANCE` in @skhema/types.

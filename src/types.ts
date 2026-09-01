@@ -34,7 +34,7 @@ export type RelationshipScope =
   | 'same_element'
   | 'same_component'
   | 'same_strategy'
-  | 'same_workspace'
+  | 'same_project'
 
 export interface MethodDiagnosticMessages {
   missing?: string

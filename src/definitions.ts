@@ -97,7 +97,7 @@ function relationship(
     cardinality: options.cardinality ?? 'zero_or_more',
     requiredForCompleteness: options.requiredForCompleteness ?? false,
     evidence: options.evidence ?? 'semantic_alignment',
-    scope: options.scope ?? ['same_strategy', 'same_workspace'],
+    scope: options.scope ?? ['same_strategy', 'same_project'],
     diagnostics: options.diagnostics ?? {
       ...(options.requiredForCompleteness
         ? { missing: `${label} is required for completeness.` }
